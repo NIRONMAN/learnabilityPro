@@ -80,6 +80,8 @@ public class SecurityConfig {
                         .dispatcherTypeMatchers(jakarta.servlet.DispatcherType.ASYNC, jakarta.servlet.DispatcherType.FORWARD, jakarta.servlet.DispatcherType.ERROR).permitAll()
                         .requestMatchers(
                                 "/api/auth/**",
+                                "/api/health",
+                                "/api/health/**",
                                 "/api/ingest/pdf/**",
                                 "/v3/api-docs/**",
                                 "/swagger-ui/**",
